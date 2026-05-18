@@ -7,9 +7,9 @@
 source .venv/bin/activate
 
 echo "----------"
-echo "uv pip install langflow"
+echo "uv sync"
 echo "----------"
-uv pip install langflow==1.7.3
+uv sync 
 
 # uvコマンドがないエラーになる場合や、
 # source $HOME/.local/bin/env
