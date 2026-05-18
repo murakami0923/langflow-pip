@@ -1,4 +1,9 @@
+# WSL2
+*:Zone.Identifier
+
+# Python venv
 .venv/
+!.venv/.gitkeep
 
+# application environment
 .env
-
